@@ -1,0 +1,12 @@
+google-generativeai
+chromadb
+httpx
+sentence-transformers
+uvicorn
+fastapi
+python-dotenv
+sqlalchemy
+llama-cpp-python
+pydantic
+pydantic-settings
+aiosqlite

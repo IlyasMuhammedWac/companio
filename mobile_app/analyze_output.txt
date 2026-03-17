@@ -1,0 +1,32 @@
+Analyzing mobile_app...                                         
+
+   info • 'listenMode' is deprecated and shouldn't be used. Use SpeechListenOptions.listenMode instead • lib/features/chat/presentation/chat_notifier.dart:226:11 • deprecated_member_use
+   info • 'partialResults' is deprecated and shouldn't be used. Use SpeechListenOptions.partialResults instead • lib/features/chat/presentation/chat_notifier.dart:227:11 • deprecated_member_use
+   info • 'onDevice' is deprecated and shouldn't be used. Use SpeechListenOptions.onDevice instead • lib/features/chat/presentation/chat_notifier.dart:228:11 • deprecated_member_use
+   info • 'cancelOnError' is deprecated and shouldn't be used. Use SpeechListenOptions.cancelOnError instead • lib/features/chat/presentation/chat_notifier.dart:229:11 • deprecated_member_use
+  error • Classes can only extend other classes • lib/features/chat/presentation/image_creation_notifier.dart:40:37 • extends_non_class
+  error • Too many positional arguments: 0 expected, but 1 found • lib/features/chat/presentation/image_creation_notifier.dart:43:51 • extra_positional_arguments
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:45:36 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:45:44 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:46:32 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:46:40 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:47:34 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:47:42 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:50:9 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:51:7 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:51:15 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:55:5 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:55:13 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:58:15 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:59:13 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:60:14 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:64:7 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:64:15 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:66:7 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:66:15 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:74:5 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:75:15 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:76:21 • undefined_identifier
+  error • Undefined name 'state' • lib/features/chat/presentation/image_creation_notifier.dart:77:22 • undefined_identifier
+  error • The function 'StateNotifierProvider' isn't defined • lib/features/chat/presentation/image_creation_notifier.dart:83:5 • undefined_function
+
